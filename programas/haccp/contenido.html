@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido de estudio — HACCP / Controles Preventivos</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <style>
+    body { background: var(--color-fondo); }
+    .material { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+    .enlace-volver-portal {
+      display: inline-block;
+      margin-bottom: 16px;
+      color: var(--color-primario-claro);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .enlace-volver-portal:hover { text-decoration: underline; }
+    .encabezado-contenido { text-align: center; margin-bottom: 8px; }
+    .encabezado-contenido h1 { color: var(--color-primario); font-size: 1.4rem; margin: 0 0 6px; }
+    .encabezado-contenido p { color: #555; margin: 0; }
+    @keyframes aparecer { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .material section, .material > h2, .material > p, .tabla-contenido, details.glosario, .cta-evaluacion {
+      animation: aparecer 0.5s ease both;
+    }
+    .material h2 { color: var(--color-primario); margin-top: 32px; font-size: 1.2rem; scroll-margin-top: 16px; }
+    .material h3 { color: var(--color-primario-claro); margin-top: 20px; font-size: 1.05rem; }
+    .material p { font-size: 0.95rem; color: #333; }
+    .material .fuente { font-size: 0.82rem; color: #777; margin-top: -8px; }
+    .tabla-contenido {
+      background: var(--color-tarjeta);
+      border: 1px solid var(--color-borde);
+      border-radius: var(--radio);
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+    .tabla-contenido a {
+      color: var(--color-primario-claro);
+      display: block;
+      padding: 6px 8px;
+      font-size: 0.9rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.15s ease, padding-left 0.15s ease;
+    }
+    .tabla-contenido a:hover { background: #eef3f0; padding-left: 14px; }
+    details.glosario {
+      margin-top: 12px;
+      background: var(--color-tarjeta);
+      border: 1px solid var(--color-borde);
+      border-radius: var(--radio);
+      padding: 4px 20px;
+    }
+    details.glosario summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--color-primario);
+      padding: 14px 0;
+      list-style: none;
+    }
+    details.glosario summary::-webkit-details-marker { display: none; }
+    details.glosario summary::before {
+      content: "▸";
+      display: inline-block;
+      margin-right: 8px;
+      transition: transform 0.2s ease;
+    }
+    details.glosario[open] summary::before { transform: rotate(90deg); }
+    details.glosario dt { font-weight: 700; margin-top: 10px; color: var(--color-primario); }
+    details.glosario dd { margin: 2px 0 0; font-size: 0.9rem; color: #333; }
+    details.glosario dd:last-of-type { margin-bottom: 18px; }
+    .cta-evaluacion {
+      margin-top: 40px;
+      text-align: center;
+      padding: 24px;
+      background: var(--color-tarjeta);
+      border: 1px solid var(--color-borde);
+      border-radius: var(--radio);
+    }
+  </style>
+</head>
+<body>
+  <div class="material">
+    <a class="enlace-volver-portal" href="../../index.html">&larr; Volver al portal</a>
+
+    <header class="encabezado-contenido">
+      <h1>Plan de Control de Peligros — HACCP y Controles Preventivos (FSMA)</h1>
+      <p>Material de estudio antes de presentar la evaluación</p>
+    </header>
+
+    <p class="fuente">Fuente: Manual de capacitación FSPCA (Alliance for Food Safety Training), Introducción y Capítulo 1.</p>
+
+    <nav class="tabla-contenido">
+      <strong>Contenido</strong>
+      <a href="#formato">1. Formato y agenda del curso</a>
+      <a href="#controles-preventivos">2. Controles preventivos basados en el riesgo</a>
+      <a href="#plan-inocuidad">3. Contenido de un plan de inocuidad alimentaria</a>
+      <a href="#individuo-calificado">4. Individuo calificado en controles preventivos</a>
+      <a href="#resumen">5. Resumen</a>
+      <a href="#glosario">6. Definiciones y siglas</a>
+    </nav>
+
+    <h2 id="formato">1. Formato y agenda del curso</h2>
+    <p>La regulación sobre <em>Buenas prácticas de manufactura actuales, análisis de peligros y controles preventivos basados en el riesgo para alimentos de consumo humano</em> (regulación sobre <em>Controles Preventivos de Alimentos para Humanos</em>) se publicó el 17 de septiembre de 2015 y tiene el propósito de garantizar la manufactura/procesamiento, el envasado y la conservación de productos alimenticios inocuos para consumo humano.</p>
+    <p>La regulación exige que ciertas actividades sean llevadas a cabo por un "individuo calificado en controles preventivos" que haya finalizado con éxito una capacitación en el desarrollo y la aplicación de controles preventivos basados en el riesgo.</p>
+    <p>El curso de la FSPCA se divide en tres partes: (1) el contenido del plan de inocuidad alimentaria y los principios de controles preventivos, (2) ejercicios prácticos para elaborar un plan de inocuidad alimentaria, y (3) los requisitos de la regulación de Controles Preventivos de Alimentos para Humanos.</p>
+
+    <h2 id="controles-preventivos">2. Controles preventivos basados en el riesgo</h2>
+    <p>Se ha adoptado universalmente un enfoque proactivo y sistemático de la inocuidad alimentaria que hace hincapié en el método de los controles preventivos, para centrar la atención en las áreas más importantes y prevenir problemas en vez de reaccionar cuando surjan.</p>
+    <p>Los enfoques basados en el riesgo se iniciaron en la década de los sesenta durante el desarrollo de los alimentos para el programa espacial estadounidense: las pruebas de producto final resultaban tan extensas que eran inviables, por lo que el foco se desplazó hacia la prevención de peligros mediante el control del proceso. Así nació el <strong>Análisis de Peligros y Puntos Críticos de Control (APPCC/HACCP)</strong>.</p>
+    <p>En un sistema HACCP: el <strong>análisis de peligros</strong> identifica los peligros del proceso; se determinan los <strong>Puntos Críticos de Control (PCC)</strong> esenciales; se definen <strong>límites críticos</strong> para cada PCC; se hace <strong>monitoreo</strong> para verificar el cumplimiento; se definen <strong>medidas correctivas</strong> para actuar cuando algo falla; y todo se registra y verifica.</p>
+    <p>El enfoque de <strong>controles preventivos (FSMA)</strong> va más allá de los PCC de proceso: también cubre peligros relacionados con <strong>alérgenos alimentarios, saneamiento y proveedores (cadena de suministro)</strong>. Además, reconoce que no todos los controles preventivos requieren un límite crítico exacto — algunos se gestionan con <strong>parámetros y frecuencias</strong>, y algunas desviaciones se resuelven con una <strong>corrección inmediata</strong> en vez de una acción correctiva formal.</p>
+
+    <h2 id="plan-inocuidad">3. Contenido de un plan de inocuidad alimentaria</h2>
+    <p>Las <strong>Buenas Prácticas de Manufactura (BPM)</strong> son los cimientos del plan de inocuidad alimentaria. El plan es un documento dinámico que se actualiza cuando cambian el sistema, el equipo, se agregan productos o se identifican nuevos peligros.</p>
+    <p>El plan de inocuidad alimentaria incluye: el análisis de peligros, los controles preventivos de proceso, de saneamiento, de alérgenos alimentarios, el programa de la cadena de suministro, y un plan de retiros del mercado. Muchos <strong>programas de prerrequisitos</strong> (BPM y otros) se manejan fuera del plan de inocuidad alimentaria, pero siguen siendo exigidos por el reglamento.</p>
+
+    <h2 id="individuo-calificado">4. Individuo calificado en controles preventivos</h2>
+    <p>Ciertas tareas deben ser llevadas a cabo o supervisadas por un "individuo calificado en controles preventivos": preparar el plan de inocuidad alimentaria, validar los controles preventivos, examinar los registros y realizar un nuevo análisis del plan. Puede ser un empleado de la instalación o apoyo externo.</p>
+
+    <h2 id="resumen">5. Resumen</h2>
+    <p>HACCP y los controles preventivos de FSMA comparten el mismo espíritu: <strong>prevenir en vez de reaccionar</strong>. Identificar los peligros, controlarlos donde es esencial (PCC/PPRO), verificar que el control funciona, y actuar rápido cuando algo se desvía — todo documentado para poder demostrarlo.</p>
+
+    <details class="glosario" id="glosario">
+      <summary>6. Definiciones y siglas (clic para expandir)</summary>
+      <dl>
+        <dt>Análisis de peligros y punto crítico de control (APPCC/HACCP)</dt>
+        <dd>Un sistema que identifica, evalúa y controla los peligros que son significativos para la inocuidad alimentaria.</dd>
+
+        <dt>Punto Crítico de Control (PCC)</dt>
+        <dd>Un punto, paso o procedimiento del proceso en el que se puede aplicar un control esencial para prevenir, eliminar o reducir un peligro a un nivel aceptable.</dd>
+
+        <dt>Límite crítico</dt>
+        <dd>El valor máximo o mínimo en que se debe controlar un parámetro biológico, químico o físico para minimizar significativamente o prevenir un peligro en un PCC.</dd>
+
+        <dt>Peligro</dt>
+        <dd>Cualquier agente biológico, químico (incluidos los radiológicos) o físico que tenga el potencial de ocasionar enfermedad o lesión.</dd>
+
+        <dt>Controles preventivos</dt>
+        <dd>Procedimientos, prácticas y procesos basados en el riesgo que se emplean para minimizar significativamente o prevenir los peligros identificados en el análisis de peligros.</dd>
+
+        <dt>Corrección</dt>
+        <dd>Acción realizada para identificar y corregir un problema durante la producción, sin activar un procedimiento formal de medidas correctivas.</dd>
+
+        <dt>Acción correctiva</dt>
+        <dd>Procedimientos que se deben llevar a cabo si no se implementan apropiadamente los controles preventivos; incluye evaluar el producto afectado y reducir la probabilidad de recurrencia.</dd>
+
+        <dt>Programas de prerrequisitos</dt>
+        <dd>Procedimientos, incluidas las BPM, que brindan las condiciones básicas ambientales y de operación necesarias para apoyar el plan de inocuidad alimentaria.</dd>
+
+        <dt>Control aplicado en la cadena de suministro</dt>
+        <dd>Un control preventivo de un peligro en una materia prima u otro ingrediente, cuando ese peligro se controla antes de su recepción.</dd>
+
+        <dt>Alérgeno alimentario</dt>
+        <dd>Leche, huevo, pescado, crustáceos, nueces de árboles, trigo, maní y frijoles de soya, entre los principales reconocidos por la regulación.</dd>
+
+        <dt>Validación</dt>
+        <dd>Obtener y evaluar evidencia científica y técnica de que una medida de control o el plan de inocuidad alimentaria es capaz de controlar eficazmente los peligros identificados.</dd>
+
+        <dt>Verificación</dt>
+        <dd>Aplicación de métodos y evaluaciones, además del monitoreo, para determinar si un control está operando según el plan.</dd>
+
+        <dt>Monitoreo</dt>
+        <dd>Conducir una secuencia planificada de observaciones o mediciones para evaluar si las medidas de control están operando según el plan.</dd>
+
+        <dt>Desviación</dt>
+        <dd>Incapacidad de cumplir con un límite crítico.</dd>
+      </dl>
+    </details>
+
+    <section class="cta-evaluacion">
+      <p>Cuando termines de repasar el material, presenta la evaluación:</p>
+      <a class="btn btn-primario" href="evaluacion.html">Realizar evaluación</a>
+    </section>
+  </div>
+</body>
+</html>

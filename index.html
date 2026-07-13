@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal de Capacitación — Sistema de Gestión de Inocuidad</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-contenido">
+      <p class="hero-etiqueta">Sistema de Gestión de Inocuidad</p>
+      <h1>Portal de Capacitación</h1>
+      <p class="hero-subtitulo">Estudia cada programa y evalúa qué tan efectiva fue tu capacitación, todo en un mismo lugar.</p>
+      <div class="hero-progreso" id="heroProgreso"></div>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section id="listaProgramas" class="lista-programas"></section>
+  </main>
+
+  <script src="programas.js"></script>
+  <script>
+    const contenedor = document.getElementById("listaProgramas");
+    const disponibles = PROGRAMAS.filter((p) => p.disponible).length;
+
+    document.getElementById("heroProgreso").innerHTML = `
+      <div class="barra-progreso">
+        <div class="barra-progreso-relleno" style="width:${(disponibles / TOTAL_PROGRAMAS_PLANEADOS) * 100}%"></div>
+      </div>
+      <span>${disponibles} de ${TOTAL_PROGRAMAS_PLANEADOS} programas disponibles</span>
+    `;
+
+    PROGRAMAS.forEach((programa, indice) => {
+      const tarjeta = document.createElement("article");
+      tarjeta.className = `tarjeta-programa ${programa.disponible ? "" : "no-disponible"}`;
+      tarjeta.style.animationDelay = `${indice * 70}ms`;
+
+      tarjeta.innerHTML = `
+        <div class="tarjeta-icono">${programa.icono || "📘"}</div>
+        <h2>${programa.nombre}</h2>
+        <p>${programa.descripcion}</p>
+        ${programa.disponible
+          ? `<div class="acciones">
+              <a class="btn btn-secundario" href="${programa.rutaContenido}">Ver contenido</a>
+              <a class="btn btn-primario" href="${programa.rutaEvaluacion}">Realizar evaluación</a>
+            </div>`
+          : `<p class="etiqueta-proximamente">Próximamente</p>`}
+      `;
+
+      contenedor.appendChild(tarjeta);
+    });
+
+    // Placeholders visuales para los programas aún no definidos, para transmitir progreso del portal.
+    const pendientes = TOTAL_PROGRAMAS_PLANEADOS - PROGRAMAS.length;
+    for (let i = 0; i < pendientes; i++) {
+      const marcador = document.createElement("article");
+      marcador.className = "tarjeta-programa marcador-pendiente";
+      marcador.style.animationDelay = `${(PROGRAMAS.length + i) * 70}ms`;
+      marcador.innerHTML = `<div class="tarjeta-icono">➕</div><p class="etiqueta-proximamente">Programa por definir</p>`;
+      contenedor.appendChild(marcador);
+    }
+  </script>
+</body>
+</html>

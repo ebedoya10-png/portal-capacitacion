@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluación de Inducción HACCP</title>
+  <link rel="stylesheet" href="../../shared/estilos-evaluacion.css">
+</head>
+<body>
+  <div class="contenedor">
+    <a class="enlace-volver" href="../../index.html">&larr; Volver al portal</a>
+
+    <header class="encabezado">
+      <h1 id="titulo"></h1>
+      <p id="subtitulo"></p>
+    </header>
+
+    <form id="formEvaluacion" novalidate>
+      <section class="datos-evaluado">
+        <div class="campo">
+          <label for="nombre">Nombre del evaluado</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+        <div class="campo">
+          <label for="cargo">Cargo / Área</label>
+          <input type="text" id="cargo" name="cargo" required>
+        </div>
+        <div class="campo">
+          <label for="fecha">Fecha</label>
+          <input type="date" id="fecha" name="fecha" required>
+        </div>
+      </section>
+
+      <p class="instrucciones">
+        Lea cada pregunta y seleccione una sola respuesta (A, B o C).
+        Nota mínima de aprobación: <strong>80% (8 de 10)</strong>.
+      </p>
+
+      <div class="progreso-quiz">
+        <div class="barra-progreso">
+          <div class="barra-progreso-relleno" id="progresoRelleno" style="width:0%"></div>
+        </div>
+        <span id="progresoTexto">0 de 10 respondidas</span>
+      </div>
+
+      <section id="preguntas" class="preguntas"></section>
+
+      <div id="mensajeError" class="mensaje-error" hidden></div>
+
+      <button type="submit" class="btn-enviar">Enviar evaluación</button>
+    </form>
+
+    <section id="resultado" class="resultado" hidden></section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="../../shared/emailjs-config.js"></script>
+  <script src="preguntas.js"></script>
+  <script src="../../shared/app-evaluacion.js"></script>
+</body>
+</html>

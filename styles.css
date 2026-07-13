@@ -1,0 +1,207 @@
+:root {
+  --color-primario: #1b4332;
+  --color-primario-claro: #2d6a4f;
+  --color-acento: #74c69d;
+  --color-fondo: #f4f6f5;
+  --color-tarjeta: #ffffff;
+  --color-texto: #1c1c1c;
+  --color-borde: #d8dcda;
+  --radio: 12px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.5;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-primario-claro) 55%, #40916c 100%);
+  color: white;
+  padding: 56px 16px 72px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255,255,255,0.12) 0, transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(255,255,255,0.10) 0, transparent 45%);
+  pointer-events: none;
+}
+
+.hero-contenido {
+  position: relative;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.hero-etiqueta {
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #d8f3dc;
+  margin: 0 0 8px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin: 0 0 12px;
+}
+
+.hero-subtitulo {
+  color: #e8f5ee;
+  font-size: 0.98rem;
+  margin: 0 auto 28px;
+  max-width: 480px;
+}
+
+.hero-progreso {
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.hero-progreso span {
+  font-size: 0.82rem;
+  color: #d8f3dc;
+}
+
+.barra-progreso {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.25);
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.barra-progreso-relleno {
+  height: 100%;
+  background: #d8f3dc;
+  border-radius: 999px;
+  transition: width 0.8s ease;
+}
+
+.contenedor {
+  max-width: 960px;
+  margin: -40px auto 0;
+  padding: 0 16px 64px;
+  position: relative;
+}
+
+.lista-programas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tarjeta-programa {
+  background: var(--color-tarjeta);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: 22px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  animation: aparecer 0.5s ease both;
+}
+
+.tarjeta-programa:not(.no-disponible):not(.marcador-pendiente):hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(27, 67, 50, 0.14);
+  border-color: var(--color-acento);
+}
+
+.tarjeta-icono {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.tarjeta-programa h2 {
+  font-size: 1.1rem;
+  color: var(--color-primario);
+  margin: 0 0 8px;
+}
+
+.tarjeta-programa p {
+  font-size: 0.92rem;
+  color: #444;
+  margin: 0 0 14px;
+}
+
+.tarjeta-programa.no-disponible,
+.tarjeta-programa.marcador-pendiente {
+  opacity: 0.55;
+  box-shadow: none;
+}
+
+.tarjeta-programa.marcador-pendiente {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-style: dashed;
+}
+
+.etiqueta-proximamente {
+  display: inline-block;
+  background: #eef3f0;
+  color: var(--color-primario-claro);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:active { transform: scale(0.96); }
+
+.btn-primario {
+  background: var(--color-primario);
+  color: white;
+}
+
+.btn-primario:hover {
+  background: var(--color-primario-claro);
+  box-shadow: 0 6px 14px rgba(27, 67, 50, 0.25);
+}
+
+.btn-secundario {
+  background: #eef3f0;
+  color: var(--color-primario);
+}
+
+.btn-secundario:hover { background: #e0e9e4; }
+
+@media (max-width: 480px) {
+  .hero h1 { font-size: 1.5rem; }
+  .hero { padding: 44px 16px 60px; }
+}
