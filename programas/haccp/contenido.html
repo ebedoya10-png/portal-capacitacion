@@ -3,81 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contenido de estudio — HACCP / Controles Preventivos</title>
+  <title>Contenido de estudio — HACCP / Controles Preventivos (ISC)</title>
   <link rel="stylesheet" href="../../styles.css">
-  <style>
-    body { background: var(--color-fondo); }
-    .material { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
-    .enlace-volver-portal {
-      display: inline-block;
-      margin-bottom: 16px;
-      color: var(--color-primario-claro);
-      text-decoration: none;
-      font-size: 0.9rem;
-    }
-    .enlace-volver-portal:hover { text-decoration: underline; }
-    .encabezado-contenido { text-align: center; margin-bottom: 8px; }
-    .encabezado-contenido h1 { color: var(--color-primario); font-size: 1.4rem; margin: 0 0 6px; }
-    .encabezado-contenido p { color: #555; margin: 0; }
-    @keyframes aparecer { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-    .material section, .material > h2, .material > p, .tabla-contenido, details.glosario, .cta-evaluacion {
-      animation: aparecer 0.5s ease both;
-    }
-    .material h2 { color: var(--color-primario); margin-top: 32px; font-size: 1.2rem; scroll-margin-top: 16px; }
-    .material h3 { color: var(--color-primario-claro); margin-top: 20px; font-size: 1.05rem; }
-    .material p { font-size: 0.95rem; color: #333; }
-    .material .fuente { font-size: 0.82rem; color: #777; margin-top: -8px; }
-    .tabla-contenido {
-      background: var(--color-tarjeta);
-      border: 1px solid var(--color-borde);
-      border-radius: var(--radio);
-      padding: 16px 20px;
-      margin: 24px 0;
-    }
-    .tabla-contenido a {
-      color: var(--color-primario-claro);
-      display: block;
-      padding: 6px 8px;
-      font-size: 0.9rem;
-      border-radius: 6px;
-      text-decoration: none;
-      transition: background 0.15s ease, padding-left 0.15s ease;
-    }
-    .tabla-contenido a:hover { background: #eef3f0; padding-left: 14px; }
-    details.glosario {
-      margin-top: 12px;
-      background: var(--color-tarjeta);
-      border: 1px solid var(--color-borde);
-      border-radius: var(--radio);
-      padding: 4px 20px;
-    }
-    details.glosario summary {
-      cursor: pointer;
-      font-weight: 600;
-      color: var(--color-primario);
-      padding: 14px 0;
-      list-style: none;
-    }
-    details.glosario summary::-webkit-details-marker { display: none; }
-    details.glosario summary::before {
-      content: "▸";
-      display: inline-block;
-      margin-right: 8px;
-      transition: transform 0.2s ease;
-    }
-    details.glosario[open] summary::before { transform: rotate(90deg); }
-    details.glosario dt { font-weight: 700; margin-top: 10px; color: var(--color-primario); }
-    details.glosario dd { margin: 2px 0 0; font-size: 0.9rem; color: #333; }
-    details.glosario dd:last-of-type { margin-bottom: 18px; }
-    .cta-evaluacion {
-      margin-top: 40px;
-      text-align: center;
-      padding: 24px;
-      background: var(--color-tarjeta);
-      border: 1px solid var(--color-borde);
-      border-radius: var(--radio);
-    }
-  </style>
+  <link rel="stylesheet" href="../../shared/estilos-contenido.css">
 </head>
 <body>
   <div class="material">
@@ -85,91 +13,413 @@
 
     <header class="encabezado-contenido">
       <h1>Plan de Control de Peligros — HACCP y Controles Preventivos (FSMA)</h1>
-      <p>Material de estudio antes de presentar la evaluación</p>
+      <p>Inducción y entrenamiento en inocuidad alimentaria — mandos medios y avanzados</p>
     </header>
 
-    <p class="fuente">Fuente: Manual de capacitación FSPCA (Alliance for Food Safety Training), Introducción y Capítulo 1.</p>
+    <p class="fuente">Fuente: Ingenio San Carlos — Plan de Control de Peligros P-HCP-079, versión 15 (junio 2026). Tiempo estimado: 45–60 min.</p>
 
     <nav class="tabla-contenido">
       <strong>Contenido</strong>
-      <a href="#formato">1. Formato y agenda del curso</a>
-      <a href="#controles-preventivos">2. Controles preventivos basados en el riesgo</a>
-      <a href="#plan-inocuidad">3. Contenido de un plan de inocuidad alimentaria</a>
-      <a href="#individuo-calificado">4. Individuo calificado en controles preventivos</a>
-      <a href="#resumen">5. Resumen</a>
-      <a href="#glosario">6. Definiciones y siglas</a>
+      <a href="#modulo-1">1. Fundamentos del plan de control de peligros (HACCP)</a>
+      <a href="#modulo-2">2. Análisis de peligros y controles preventivos (FSMA)</a>
+      <a href="#modulo-3">3. El plan de control de peligros de ISC — panorama</a>
+      <a href="#modulo-4">4. Detalle de los 3 PCC</a>
+      <a href="#modulo-5">5. Detalle de los 4 PPRO</a>
+      <a href="#modulo-6">6. Por qué importan los controles: el rol de los mandos medios</a>
+      <a href="#modulo-7">7. Glosario</a>
+      <a href="#modulo-8">8. Refuerzo aplicado a ISC</a>
     </nav>
 
-    <h2 id="formato">1. Formato y agenda del curso</h2>
-    <p>La regulación sobre <em>Buenas prácticas de manufactura actuales, análisis de peligros y controles preventivos basados en el riesgo para alimentos de consumo humano</em> (regulación sobre <em>Controles Preventivos de Alimentos para Humanos</em>) se publicó el 17 de septiembre de 2015 y tiene el propósito de garantizar la manufactura/procesamiento, el envasado y la conservación de productos alimenticios inocuos para consumo humano.</p>
-    <p>La regulación exige que ciertas actividades sean llevadas a cabo por un "individuo calificado en controles preventivos" que haya finalizado con éxito una capacitación en el desarrollo y la aplicación de controles preventivos basados en el riesgo.</p>
-    <p>El curso de la FSPCA se divide en tres partes: (1) el contenido del plan de inocuidad alimentaria y los principios de controles preventivos, (2) ejercicios prácticos para elaborar un plan de inocuidad alimentaria, y (3) los requisitos de la regulación de Controles Preventivos de Alimentos para Humanos.</p>
+    <!-- Módulo 1 -->
+    <section class="modulo" id="modulo-1">
+      <div class="modulo-encabezado">
+        <div class="modulo-icono">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <h2>Módulo 1 · Fundamentos del plan de control de peligros (HACCP)</h2>
+      </div>
 
-    <h2 id="controles-preventivos">2. Controles preventivos basados en el riesgo</h2>
-    <p>Se ha adoptado universalmente un enfoque proactivo y sistemático de la inocuidad alimentaria que hace hincapié en el método de los controles preventivos, para centrar la atención en las áreas más importantes y prevenir problemas en vez de reaccionar cuando surjan.</p>
-    <p>Los enfoques basados en el riesgo se iniciaron en la década de los sesenta durante el desarrollo de los alimentos para el programa espacial estadounidense: las pruebas de producto final resultaban tan extensas que eran inviables, por lo que el foco se desplazó hacia la prevención de peligros mediante el control del proceso. Así nació el <strong>Análisis de Peligros y Puntos Críticos de Control (APPCC/HACCP)</strong>.</p>
-    <p>En un sistema HACCP: el <strong>análisis de peligros</strong> identifica los peligros del proceso; se determinan los <strong>Puntos Críticos de Control (PCC)</strong> esenciales; se definen <strong>límites críticos</strong> para cada PCC; se hace <strong>monitoreo</strong> para verificar el cumplimiento; se definen <strong>medidas correctivas</strong> para actuar cuando algo falla; y todo se registra y verifica.</p>
-    <p>El enfoque de <strong>controles preventivos (FSMA)</strong> va más allá de los PCC de proceso: también cubre peligros relacionados con <strong>alérgenos alimentarios, saneamiento y proveedores (cadena de suministro)</strong>. Además, reconoce que no todos los controles preventivos requieren un límite crítico exacto — algunos se gestionan con <strong>parámetros y frecuencias</strong>, y algunas desviaciones se resuelven con una <strong>corrección inmediata</strong> en vez de una acción correctiva formal.</p>
+      <h3>1.1 ¿Qué es HACCP?</h3>
+      <p><strong>HACCP</strong> (en inglés <em>Hazard Analysis and Critical Control Points</em>; en español <strong>APPCC</strong>) es un <strong>sistema preventivo</strong> que <strong>identifica, evalúa y controla</strong> los peligros significativos para la inocuidad de los alimentos. La idea central: en lugar de <em>reaccionar</em> analizando el producto terminado, se <strong>anticipa</strong> el peligro y se controla en el punto del proceso donde importa.</p>
 
-    <h2 id="plan-inocuidad">3. Contenido de un plan de inocuidad alimentaria</h2>
-    <p>Las <strong>Buenas Prácticas de Manufactura (BPM)</strong> son los cimientos del plan de inocuidad alimentaria. El plan es un documento dinámico que se actualiza cuando cambian el sistema, el equipo, se agregan productos o se identifican nuevos peligros.</p>
-    <p>El plan de inocuidad alimentaria incluye: el análisis de peligros, los controles preventivos de proceso, de saneamiento, de alérgenos alimentarios, el programa de la cadena de suministro, y un plan de retiros del mercado. Muchos <strong>programas de prerrequisitos</strong> (BPM y otros) se manejan fuera del plan de inocuidad alimentaria, pero siguen siendo exigidos por el reglamento.</p>
+      <h3>1.2 Origen: nació para prevenir, no para inspeccionar</h3>
+      <p>El enfoque surgió en los años 60 con el <strong>programa espacial de EE. UU.</strong>: probar todo el producto final para garantizar inocuidad era inviable. El foco se movió hacia <strong>prevenir el peligro</strong> mediante el control del proceso. Hoy lo avalan el Codex Alimentarius, la FDA y numerosos países.</p>
 
-    <h2 id="individuo-calificado">4. Individuo calificado en controles preventivos</h2>
-    <p>Ciertas tareas deben ser llevadas a cabo o supervisadas por un "individuo calificado en controles preventivos": preparar el plan de inocuidad alimentaria, validar los controles preventivos, examinar los registros y realizar un nuevo análisis del plan. Puede ser un empleado de la instalación o apoyo externo.</p>
+      <h3>1.3 Los tres tipos (familias) de peligro</h3>
+      <table>
+        <tr><th>Familia</th><th>Ejemplos</th></tr>
+        <tr><td><strong>Biológico</strong></td><td>Patógenos, microorganismos</td></tr>
+        <tr><td><strong>Químico</strong> (incluye radiológicos y alérgenos)</td><td>Residuales de sustancias, sulfitos, metales pesados</td></tr>
+        <tr><td><strong>Físico</strong></td><td>Material extraño: metal, vidrio, piedra, piezas de máquina</td></tr>
+      </table>
 
-    <h2 id="resumen">5. Resumen</h2>
-    <p>HACCP y los controles preventivos de FSMA comparten el mismo espíritu: <strong>prevenir en vez de reaccionar</strong>. Identificar los peligros, controlarlos donde es esencial (PCC/PPRO), verificar que el control funciona, y actuar rápido cuando algo se desvía — todo documentado para poder demostrarlo.</p>
+      <h3>1.4 Los 7 principios del HACCP</h3>
+      <p>
+        1. <strong>Análisis de peligros</strong> — identificar peligros significativos y sus medidas de control.<br>
+        2. <strong>Determinar los PCC</strong> — puntos donde el control es esencial.<br>
+        3. <strong>Establecer límites críticos</strong> — el valor máx/mín que separa lo aceptable de lo inaceptable.<br>
+        4. <strong>Monitorear los PCC</strong> — observaciones y mediciones planificadas.<br>
+        5. <strong>Acciones correctivas</strong> — qué hacer cuando se sale del límite crítico.<br>
+        6. <strong>Verificación</strong> — confirmar que el sistema funciona como se planificó.<br>
+        7. <strong>Registros y documentación</strong> — evidencia de que todo lo anterior realmente ocurre.
+      </p>
+      <p>Los principios <strong>4, 5 y 7</strong> (monitorear, corregir, registrar) son justamente donde intervienen a diario los mandos medios y su equipo.</p>
 
-    <details class="glosario" id="glosario">
-      <summary>6. Definiciones y siglas (clic para expandir)</summary>
-      <dl>
-        <dt>Análisis de peligros y punto crítico de control (APPCC/HACCP)</dt>
-        <dd>Un sistema que identifica, evalúa y controla los peligros que son significativos para la inocuidad alimentaria.</dd>
+      <div class="callout-aprendido">
+        <strong>✔ Comprueba lo aprendido — Módulo 1</strong>
+        <ul>
+          <li>¿Con tus palabras, qué diferencia hay entre <em>prevenir</em> en el proceso e <em>inspeccionar</em> el producto terminado?</li>
+          <li>Menciona las tres familias de peligro y un ejemplo de cada una en la producción de azúcar.</li>
+          <li>¿Cuáles de los 7 principios ejecuta tu equipo en el turno?</li>
+        </ul>
+      </div>
+    </section>
 
-        <dt>Punto Crítico de Control (PCC)</dt>
-        <dd>Un punto, paso o procedimiento del proceso en el que se puede aplicar un control esencial para prevenir, eliminar o reducir un peligro a un nivel aceptable.</dd>
+    <!-- Módulo 2 -->
+    <section class="modulo" id="modulo-2">
+      <div class="modulo-encabezado">
+        <div class="modulo-icono">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/>
+            <path d="M3 12l9 4.5 9-4.5"/>
+            <path d="M3 16.5l9 4.5 9-4.5"/>
+          </svg>
+        </div>
+        <h2>Módulo 2 · Análisis de peligros y controles preventivos (FSMA)</h2>
+      </div>
 
-        <dt>Límite crítico</dt>
-        <dd>El valor máximo o mínimo en que se debe controlar un parámetro biológico, químico o físico para minimizar significativamente o prevenir un peligro en un PCC.</dd>
+      <h3>2.1 Qué añade FSMA al enfoque HACCP</h3>
+      <p><strong>FSMA</strong> (Ley de Modernización de la Inocuidad de los Alimentos, FDA, 2015) <strong>no reemplaza a HACCP: lo amplía.</strong> Un <strong>peligro que requiere control preventivo</strong> es un peligro razonablemente previsible que, por su severidad y probabilidad, exige un control formal con sus componentes (monitoreo, correcciones, verificación y registros).</p>
 
-        <dt>Peligro</dt>
-        <dd>Cualquier agente biológico, químico (incluidos los radiológicos) o físico que tenga el potencial de ocasionar enfermedad o lesión.</dd>
+      <h3>2.2 Las cuatro familias de controles preventivos</h3>
+      <table>
+        <tr><th>Control preventivo</th><th>Qué controla</th></tr>
+        <tr><td><strong>Proceso</strong></td><td>Controles en pasos del proceso, típicamente los PCC (con límites críticos).</td></tr>
+        <tr><td><strong>Alérgenos</strong></td><td>Prevenir el contacto cruzado y garantizar el etiquetado correcto (p. ej. sulfitos).</td></tr>
+        <tr><td><strong>Saneamiento</strong></td><td>Higiene y control de patógenos ambientales en superficies y ambiente.</td></tr>
+        <tr><td><strong>Cadena de suministro</strong></td><td>Controlar peligros en materias primas mediante proveedores aprobados (p. ej. madurantes en campo).</td></tr>
+      </table>
+      <p>El plan de inocuidad se completa con un <strong>plan de retiro del mercado</strong> y se apoya sobre los <strong>programas de prerrequisitos (BPM)</strong> como cimiento obligatorio.</p>
 
-        <dt>Controles preventivos</dt>
-        <dd>Procedimientos, prácticas y procesos basados en el riesgo que se emplean para minimizar significativamente o prevenir los peligros identificados en el análisis de peligros.</dd>
+      <h3>2.3 Vocabulario clave (aparece en el plan de ISC)</h3>
+      <p>
+        <strong>Individuo calificado en controles preventivos</strong> — persona capacitada que prepara y valida el plan, revisa registros y realiza el nuevo análisis.<br>
+        <strong>Límite crítico vs. parámetros y valores</strong> — el PCC exige un valor máx/mín exacto; otros controles usan criterios de acción o frecuencias.<br>
+        <strong>Corrección vs. acción correctiva</strong> — la corrección es el arreglo inmediato; la acción correctiva además evita que se repita y evalúa el producto afectado.<br>
+        <strong>Validación vs. verificación</strong> — validar es demostrar con evidencia que el control funciona; verificar es comprobar que se está aplicando.<br>
+        <strong>PPNI</strong> — Producto Potencialmente No Inocuo: producto que se separa cuando un control se incumple.
+      </p>
 
-        <dt>Corrección</dt>
-        <dd>Acción realizada para identificar y corregir un problema durante la producción, sin activar un procedimiento formal de medidas correctivas.</dd>
+      <div class="callout-aprendido">
+        <strong>✔ Comprueba lo aprendido — Módulo 2</strong>
+        <ul>
+          <li>¿A cuál de las cuatro familias de control preventivo pertenecen los sulfitos? ¿Y los madurantes?</li>
+          <li>Explica con un ejemplo del Ingenio la diferencia entre corrección y acción correctiva.</li>
+          <li>¿Qué significa declarar un producto como PPNI?</li>
+        </ul>
+      </div>
+    </section>
 
-        <dt>Acción correctiva</dt>
-        <dd>Procedimientos que se deben llevar a cabo si no se implementan apropiadamente los controles preventivos; incluye evaluar el producto afectado y reducir la probabilidad de recurrencia.</dd>
+    <!-- Módulo 3 -->
+    <section class="modulo" id="modulo-3">
+      <div class="modulo-encabezado">
+        <div class="modulo-icono">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="5" cy="6" r="2"/>
+            <circle cx="12" cy="18" r="2"/>
+            <circle cx="19" cy="6" r="2"/>
+            <path d="M5 8v4a4 4 0 0 0 4 4h1"/>
+            <path d="M19 8v4a4 4 0 0 1-4 4h-1"/>
+          </svg>
+        </div>
+        <h2>Módulo 3 · El plan de control de peligros de ISC — panorama</h2>
+      </div>
 
-        <dt>Programas de prerrequisitos</dt>
-        <dd>Procedimientos, incluidas las BPM, que brindan las condiciones básicas ambientales y de operación necesarias para apoyar el plan de inocuidad alimentaria.</dd>
+      <p><strong>Documento oficial:</strong> P-HCP-079, versión 15 (junio 2026). <strong>Producto protegido:</strong> azúcar en sus presentaciones (blanco, crudo, grano fino, orgánico; 25/50 kg y big bag).</p>
+      <p><strong>En total: 7 controles → 3 PCC + 4 PPRO</strong>, distribuidos a lo largo de la cadena.</p>
 
-        <dt>Control aplicado en la cadena de suministro</dt>
-        <dd>Un control preventivo de un peligro en una materia prima u otro ingrediente, cuando ese peligro se controla antes de su recepción.</dd>
+      <h3>3.1 PCC vs. PPRO en ISC</h3>
+      <table>
+        <tr><th></th><th>PCC (Punto Crítico de Control)</th><th>PPRO (Programa de Prerrequisitos Operativo)</th></tr>
+        <tr><td>Qué es</td><td>Paso donde el control es esencial para prevenir/eliminar/reducir un peligro</td><td>Control de un peligro significativo que no siempre exige un límite crítico exacto</td></tr>
+        <tr><td>Criterio</td><td>Límite crítico medible</td><td>Criterios de acción y frecuencias</td></tr>
+        <tr><td>Al fallar</td><td>Riesgo directo al consumidor; acción inmediata</td><td>Refuerza y complementa a los PCC; también protege al consumidor</td></tr>
+      </table>
+      <p><strong>Error común a corregir:</strong> creer que un PPRO es "menos importante". No lo es. Si el PPRO de sulfitos falla, hay un alérgeno no declarado en el azúcar. La diferencia es de <em>mecanismo de control</em>, no de importancia.</p>
 
-        <dt>Alérgeno alimentario</dt>
-        <dd>Leche, huevo, pescado, crustáceos, nueces de árboles, trigo, maní y frijoles de soya, entre los principales reconocidos por la regulación.</dd>
+      <h3>3.2 Mapa del proceso y dónde vigilamos los peligros</h3>
+      <div class="diagrama-proceso">
+        <div class="etapa-proceso"><strong>1. Recepción y preparación de caña</strong><span>PPRO: Madurantes</span></div>
+        <div class="flecha-proceso">→</div>
+        <div class="etapa-proceso"><strong>2. Preparación de jugo, clarificación y filtración</strong><span>PPRO: Sulfitos</span></div>
+        <div class="flecha-proceso">→</div>
+        <div class="etapa-proceso"><strong>3. Secado y enfriamiento de azúcar</strong><span>PPRO: Material extraño no metálico · Rejillas magnéticas</span></div>
+        <div class="flecha-proceso">→</div>
+        <div class="etapa-proceso"><strong>4. Empaque industrial</strong><span>PCC: Metales caída libre · Conteo big bag</span></div>
+        <div class="flecha-proceso">→</div>
+        <div class="etapa-proceso"><strong>5. Almacenamiento y despacho</strong><span>PCC: Detección de metales banda</span></div>
+      </div>
 
-        <dt>Validación</dt>
-        <dd>Obtener y evaluar evidencia científica y técnica de que una medida de control o el plan de inocuidad alimentaria es capaz de controlar eficazmente los peligros identificados.</dd>
+      <h3>3.3 Resumen de los 7 controles</h3>
+      <table>
+        <tr><th>#</th><th>Tipo</th><th>Control</th><th>Etapa</th><th>Peligro</th></tr>
+        <tr><td>1</td><td>PCC</td><td>Detección de metales en banda</td><td>Almacenamiento y despacho</td><td>Físico: metal (ferroso, no ferroso, inox.)</td></tr>
+        <tr><td>2</td><td>PCC</td><td>Detección de metales en caída libre</td><td>Empaque industrial</td><td>Físico: metal (ferroso, no ferroso, inox.)</td></tr>
+        <tr><td>3</td><td>PCC</td><td>Conteo de piezas báscula big bag</td><td>Empaque industrial</td><td>Físico: piezas móviles de la empacadora</td></tr>
+        <tr><td>4</td><td>PPRO</td><td>Madurantes</td><td>Recepción y preparación de caña</td><td>Químico: residuales de maduración</td></tr>
+        <tr><td>5</td><td>PPRO</td><td>Sulfitos</td><td>Preparación de jugo (sulfitación)</td><td>Químico – alérgeno: sulfitos</td></tr>
+        <tr><td>6</td><td>PPRO</td><td>Retención de material extraño no metálico</td><td>Secado y enfriamiento (clasificación)</td><td>Físico: vidrio, madera, piedra</td></tr>
+        <tr><td>7</td><td>PPRO</td><td>Rejillas magnéticas</td><td>Secado y enfriamiento (retención magnética)</td><td>Físico: metal ferroso</td></tr>
+      </table>
+      <p><strong>Referencia de nivel permitido</strong> (aplica a varios controles físicos): Directriz FDA CPG Sec. 555.425 — material extraño duro/cortopunzante <strong>&gt; 7 mm</strong> representa un riesgo para la salud del consumidor.</p>
 
-        <dt>Verificación</dt>
-        <dd>Aplicación de métodos y evaluaciones, además del monitoreo, para determinar si un control está operando según el plan.</dd>
+      <div class="callout-aprendido">
+        <strong>✔ Comprueba lo aprendido — Módulo 3</strong>
+        <ul>
+          <li>Sin mirar la tabla: ¿cuántos PCC y cuántos PPRO tiene ISC?</li>
+          <li>¿En qué etapas del proceso hay controles? Nombra al menos tres.</li>
+          <li>¿Por qué las rejillas magnéticas y los detectores de metales atacan el mismo peligro en momentos distintos?</li>
+        </ul>
+      </div>
+    </section>
 
-        <dt>Monitoreo</dt>
-        <dd>Conducir una secuencia planificada de observaciones o mediciones para evaluar si las medidas de control están operando según el plan.</dd>
+    <!-- Módulo 4 -->
+    <section class="modulo" id="modulo-4">
+      <div class="modulo-encabezado">
+        <div class="modulo-icono">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 15a8 8 0 1 1 16 0"/>
+            <path d="M12 15l4-5"/>
+            <circle cx="12" cy="15" r="1"/>
+          </svg>
+        </div>
+        <h2>Módulo 4 · Detalle de los 3 PCC</h2>
+      </div>
+      <p>Formato de cada ficha: <strong>Peligro → Medida de control → Límite crítico → Monitoreo → Corrección → Acción correctiva → Por qué importa.</strong></p>
 
-        <dt>Desviación</dt>
-        <dd>Incapacidad de cumplir con un límite crítico.</dd>
-      </dl>
-    </details>
+      <div class="ficha-control">
+        <h3>PCC-1 · Detección de partículas metálicas en banda</h3>
+        <dl>
+          <dt>Etapa</dt><dd>Almacenamiento y despacho (AYD) — transporte de azúcar por banda.</dd>
+          <dt>Peligro</dt><dd>Material extraño metálico (ferroso, no ferroso y acero inoxidable).</dd>
+          <dt>Límite crítico</dt><dd>Rechazar los 3 patrones en cada verificación (2,5 mm inox / 2,2 mm ferroso / 2,2 mm no ferroso).</dd>
+          <dt>Monitoreo</dt><dd>Cada 4 h (auxiliar de inocuidad) y 1 vez/día (instrumentista). Registro: F-HCP-181.</dd>
+          <dt>Corrección</dt><dd>Si un patrón no es rechazado → avisar al muestrero, segregar el producto desde la última verificación correcta, declararlo PPNI y validar el detector una vez restablecido.</dd>
+          <dt>Acción correctiva</dt><dd>Incrementar la frecuencia de mantenimiento, analizar la causa y documentar planes de acción en NOVA.</dd>
+          <dt>Por qué importa</dt><dd>Es la barrera final contra metal en el azúcar antes del despacho al cliente.</dd>
+        </dl>
+      </div>
+
+      <div class="ficha-control">
+        <h3>PCC-2 · Detección de partículas metálicas en caída libre</h3>
+        <dl>
+          <dt>Etapa</dt><dd>Empaque industrial (EMI).</dd>
+          <dt>Peligro</dt><dd>Material extraño metálico (ferroso, no ferroso y acero inoxidable).</dd>
+          <dt>Límite crítico</dt><dd>Rechazar los 3 patrones (sensibilidad mayor: 1,5 mm inox / 1,2 mm ferroso / 1,2 mm no ferroso).</dd>
+          <dt>Monitoreo</dt><dd>Cada 4 h y 1 vez/día. Registro: F-HCP-188.</dd>
+          <dt>Corrección</dt><dd>Segregar el producto desde la última verificación correcta, declarar PPNI y definir acciones con el producto separado.</dd>
+          <dt>Acción correctiva</dt><dd>Mantenimiento preventivo/predictivo, análisis de causa y planes de acción.</dd>
+          <dt>Por qué importa</dt><dd>Intercepta el metal durante el empaque, con mayor sensibilidad que el detector de banda.</dd>
+        </dl>
+      </div>
+
+      <div class="ficha-control">
+        <h3>PCC-3 · Conteo de piezas de la báscula big bag</h3>
+        <dl>
+          <dt>Etapa</dt><dd>Empaque industrial (EMI) — báscula big bag.</dd>
+          <dt>Peligro</dt><dd>Físico — piezas móviles de la empacadora que puedan caer al producto.</dd>
+          <dt>Límite crítico / criterio</dt><dd>Al momento del inventario deben encontrarse todas las piezas del formato (apoyo con registro fotográfico). Referencia: material extraño &gt; 7 mm.</dd>
+          <dt>Monitoreo</dt><dd>1 vez por turno en operación y después de cada intervención. Registro: F-HCP-185.</dd>
+          <dt>Corrección</dt><dd>Si falta una pieza → notificar a supervisión, elaboración, inocuidad y muestrero; declarar PPNI y definir la labor de verificación.</dd>
+          <dt>Acción correctiva</dt><dd>Análisis de causa de la avería, plan de acción y seguimiento de su eficacia.</dd>
+          <dt>Por qué importa</dt><dd>Una pieza suelta de la máquina en un big bag es un peligro físico grande y difícil de detectar aguas abajo.</dd>
+        </dl>
+      </div>
+
+      <div class="callout-aprendido">
+        <strong>✔ Comprueba lo aprendido — Módulo 4</strong>
+        <ul>
+          <li>Los tres PCC comparten un mismo criterio de fondo (FDA &gt; 7 mm). ¿Cuál es la diferencia entre lo que controla cada uno?</li>
+          <li>¿Qué registro corresponde a cada PCC?</li>
+          <li>Ante un patrón no rechazado, ordena los pasos: ¿segregar, declarar PPNI, avisar, validar?</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Módulo 5 -->
+    <section class="modulo" id="modulo-5">
+      <div class="modulo-encabezado">
+        <div class="modulo-icono">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16l-6 8v6l-4 2v-8L4 4z"/>
+          </svg>
+        </div>
+        <h2>Módulo 5 · Detalle de los 4 PPRO</h2>
+      </div>
+
+      <div class="ficha-control">
+        <h3>PPRO-1 · Madurantes</h3>
+        <dl>
+          <dt>Etapa</dt><dd>Recepción y preparación de caña (RPC) — cosecha de caña.</dd>
+          <dt>Peligro</dt><dd>Químico — residuales de sustancias aplicadas en la maduración de la caña. Familia FSMA: cadena de suministro.</dd>
+          <dt>Criterio de acción</dt><dd>Cumplir el tiempo de carencia (p. ej. 1 semana para ciertos productos) y los niveles de trazas permitidos según el Codex Alimentarius.</dd>
+          <dt>Monitoreo</dt><dd>Revisión diaria del informe de Control Agroindustrial; análisis externo cuando se requiere. Registro: F-HCP-162.</dd>
+          <dt>Corrección</dt><dd>Ante incumplimiento del tiempo de carencia → trazabilidad de la suerte y mezcla en proporción con una suerte que cumple.</dd>
+          <dt>Acción correctiva</dt><dd>Muestreo y análisis de trazas; revisión y ajuste de los programas de control.</dd>
+          <dt>Por qué importa</dt><dd>Controla el peligro desde el campo, antes de que la caña entre a fábrica.</dd>
+        </dl>
+      </div>
+
+      <div class="ficha-control">
+        <h3>PPRO-2 · Sulfitos</h3>
+        <dl>
+          <dt>Etapa</dt><dd>Preparación de jugo, clarificación y filtración (PJCF) — sulfitación. Familia FSMA: alérgenos.</dd>
+          <dt>Criterio de acción</dt><dd>Residual en azúcar ≤ 10 mg/kg (límite normativo), con criterio interno más estricto de 6 mg/kg (CODEX STAN 1-1985).</dd>
+          <dt>Monitoreo</dt><dd>Análisis de sulfitos (método NTC 5970). Azúcar cada 2 h; jugo cada 1 h; meladura cada 4 h. Registro: F-PA08-111.</dd>
+          <dt>Corrección</dt><dd>Si supera el límite normativo (10 mg/kg) → declarar PPNI y dejar el producto en cuarentena hasta verificar disminución.</dd>
+          <dt>Acción correctiva</dt><dd>Muestreo y análisis del producto afectado; revisión/ajuste del sistema de sulfitación.</dd>
+          <dt>Por qué importa</dt><dd>Un alérgeno no declarado o por encima del límite es un riesgo directo para consumidores sensibles y un incumplimiento normativo.</dd>
+        </dl>
+      </div>
+
+      <div class="ficha-control">
+        <h3>PPRO-3 · Retención de material extraño no metálico</h3>
+        <dl>
+          <dt>Etapa</dt><dd>Secado y enfriamiento de azúcar (SEA) — clasificación de grano.</dd>
+          <dt>Peligro</dt><dd>Físico — partículas extrañas (vidrio, astillas de madera, piedras).</dd>
+          <dt>Criterio de acción</dt><dd>Mallas mesh 10/14/16/30 íntegras y ausencia de vidrio. Referencia FDA &gt; 7 mm y NTC-ISO 22002-1.</dd>
+          <dt>Monitoreo</dt><dd>Revisión de mallas e inspección del rechazo de la clasificadora cada 4 h. Registro: F-HCP-171.</dd>
+          <dt>Corrección</dt><dd>Ante ruptura de malla → verificar el detector de metales; si hay desviación, retener producto y evaluar.</dd>
+          <dt>Acción correctiva</dt><dd>Declaración de producto no inocuo si aplica y disposición final; ajuste del mantenimiento de mallas.</dd>
+          <dt>Por qué importa</dt><dd>Las mallas son la barrera contra material extraño no metálico, que los detectores de metales no captan.</dd>
+        </dl>
+      </div>
+
+      <div class="ficha-control">
+        <h3>PPRO-4 · Rejillas magnéticas</h3>
+        <dl>
+          <dt>Etapa</dt><dd>Secado y enfriamiento de azúcar (SEA) — retención magnética con rejillas (2 por línea, imanes de tierras raras/neodimio).</dd>
+          <dt>Criterio de acción</dt><dd>Fuerza magnética ≥ 6.821 Gauss; rejillas íntegras.</dd>
+          <dt>Monitoreo</dt><dd>Verificación interna mensual, externa semestral (laboratorio) e inspección visual por turno.</dd>
+          <dt>Corrección</dt><dd>Ante desviación de fuerza magnética → verificar el detector de metales; si falló, retener producción.</dd>
+          <dt>Acción correctiva</dt><dd>Análisis de causa, revisión de frecuencias de mantenimiento y verificación del estado físico de las rejillas.</dd>
+          <dt>Por qué importa</dt><dd>Complementan a los detectores de metales, reteniendo partículas ferrosas antes del empaque (defensa en capas).</dd>
+        </dl>
+      </div>
+
+      <p><strong>Regla general de disposición</strong> (aplica a todos los PPRO): cuando un criterio de acción no se cumple, el producto afectado se declara PPNI, se separa y se dispone según resultados: liberación, reproceso o venta a industria no alimentaria.</p>
+
+      <div class="callout-aprendido">
+        <strong>✔ Comprueba lo aprendido — Módulo 5</strong>
+        <ul>
+          <li>¿Por qué el criterio interno de sulfitos (6 mg/kg) es más estricto que el normativo (10 mg/kg)?</li>
+          <li>¿Qué peligro cubre el PPRO de mallas que no cubren los detectores de metales?</li>
+          <li>Explica la "defensa en capas" entre rejillas magnéticas y detectores de metales.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Módulo 6 -->
+    <section class="modulo" id="modulo-6">
+      <div class="modulo-encabezado">
+        <div class="modulo-icono">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="4" width="12" height="16" rx="2"/>
+            <path d="M9 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <h2>Módulo 6 · Por qué importan los controles: el rol de los mandos medios</h2>
+      </div>
+
+      <p><strong>Un control solo protege si se ejecuta y se registra.</strong></p>
+      <p>
+        Un <strong>monitoreo omitido</strong> = un lote sin evidencia de inocuidad.<br>
+        Un <strong>registro sin llenar</strong> = para la auditoría (BRC, FSSC, cliente), el control no ocurrió.<br>
+        Una <strong>desviación callada</strong> = riesgo que llega al consumidor y riesgo legal/reputacional para el Ingenio.
+      </p>
+
+      <h3>Lo que se espera de los mandos medios</h3>
+      <p>
+        1. <strong>Asegurar el monitoreo</strong> — que cada PCC/PPRO se verifique en la frecuencia definida, sin excepciones.<br>
+        2. <strong>Actuar ante desviaciones</strong> — aplicar la corrección, segregar el producto y declarar PPNI cuando corresponda.<br>
+        3. <strong>Garantizar el registro</strong> — firmar y conservar la evidencia (formatos F-HCP-…).<br>
+        4. <strong>Escalar y analizar causa</strong> — impulsar la acción correctiva y documentar el plan en NOVA.<br>
+        5. <strong>Formar al equipo</strong> — explicar a los operarios por qué existe el control, no solo cómo se hace.
+      </p>
+    </section>
+
+    <!-- Módulo 7 -->
+    <section class="modulo" id="modulo-7">
+      <div class="modulo-encabezado">
+        <div class="modulo-icono">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 5c2-1.5 5-1.5 7 0v13c-2-1.5-5-1.5-7 0V5z"/>
+            <path d="M20 5c-2-1.5-5-1.5-7 0v13c2-1.5 5-1.5 7 0V5z"/>
+          </svg>
+        </div>
+        <h2>Módulo 7 · Glosario</h2>
+      </div>
+
+      <details class="glosario">
+        <summary>Ver definiciones (clic para expandir)</summary>
+        <dl>
+          <dt>HACCP / APPCC</dt><dd>Sistema que identifica, evalúa y controla los peligros significativos para la inocuidad.</dd>
+          <dt>Peligro</dt><dd>Agente biológico, químico (incl. radiológico) o físico con potencial de causar enfermedad o lesión.</dd>
+          <dt>PCC</dt><dd>Punto/etapa donde el control es esencial para prevenir, eliminar o reducir un peligro a nivel aceptable.</dd>
+          <dt>PPRO</dt><dd>Programa de prerrequisitos operativo: controla un peligro significativo con criterios de acción y frecuencias.</dd>
+          <dt>Límite crítico</dt><dd>Valor máx/mín que separa lo aceptable de lo inaceptable en un PCC.</dd>
+          <dt>Criterio de acción</dt><dd>Frecuencia o condición que evalúa el cumplimiento en un PPRO (no siempre un valor exacto).</dd>
+          <dt>Monitoreo</dt><dd>Secuencia planificada de observaciones o mediciones para verificar que el control opera.</dd>
+          <dt>Corrección</dt><dd>Arreglo inmediato del problema.</dd>
+          <dt>Acción correctiva</dt><dd>Evita la recurrencia y evalúa el producto afectado, además de corregir.</dd>
+          <dt>Validación</dt><dd>Evidencia de que el control es capaz de funcionar.</dd>
+          <dt>Verificación</dt><dd>Comprobación de que el control se está aplicando.</dd>
+          <dt>PPNI</dt><dd>Producto Potencialmente No Inocuo: se separa cuando un control se incumple.</dd>
+          <dt>BPM / BPM actuales</dt><dd>Buenas Prácticas de Manufactura: cimiento del plan de inocuidad.</dd>
+          <dt>Contacto cruzado de alérgenos</dt><dd>Incorporación involuntaria de un alérgeno en un alimento.</dd>
+          <dt>NOVA</dt><dd>Aplicativo donde ISC documenta y da seguimiento a los planes de acción.</dd>
+        </dl>
+      </details>
+    </section>
+
+    <!-- Módulo 8 -->
+    <section class="modulo" id="modulo-8">
+      <div class="modulo-encabezado">
+        <div class="modulo-icono">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18h6"/>
+            <path d="M10 21h4"/>
+            <path d="M12 3a6 6 0 0 0-3 11c.6.5 1 1.3 1 2h4c0-.7.4-1.5 1-2a6 6 0 0 0-3-11z"/>
+          </svg>
+        </div>
+        <h2>Módulo 8 · Refuerzo aplicado a ISC</h2>
+      </div>
+
+      <div class="caso">
+        <strong>Caso A — Detector de metales.</strong> Durante la verificación de las 10:00, el detector de banda no rechaza el patrón de acero inoxidable. <em>¿Qué haces?</em> → Avisar al muestrero, segregar el producto desde la última verificación correcta (06:00), declararlo PPNI, validar el detector una vez restablecido y abrir el análisis de causa en NOVA. Registro: F-HCP-181.
+      </div>
+      <div class="caso">
+        <strong>Caso B — Sulfitos.</strong> El análisis de azúcar arroja 12 mg/kg de sulfitos. <em>¿Qué haces?</em> → Supera el límite normativo (10 mg/kg): declarar PPNI, dejar el producto en cuarentena para monitoreo por laboratorio y revisar/ajustar el sistema de sulfitación. Registro: F-PA08-111.
+      </div>
+      <div class="caso">
+        <strong>Caso C — Big bag.</strong> Tras una intervención mecánica en la báscula, falta una pieza en el inventario del formato. <em>¿Qué haces?</em> → Notificar a supervisión/elaboración/inocuidad, declarar PPNI, ubicar la pieza y hacer análisis de causa. Registro: F-HCP-185.
+      </div>
+      <div class="caso">
+        <strong>Caso D — Malla rota.</strong> En la inspección de las mallas de la clasificadora se detecta una ruptura. <em>¿Qué haces?</em> → Verificar el comportamiento del detector de metales; si hay desviación, retener producto y evaluar disposición; ajustar el mantenimiento de mallas. Registro: F-HCP-171.
+      </div>
+
+      <p class="fuente">
+        Fuentes: Ingenio San Carlos — Plan de Control de Peligros P-HCP-079 v15 (jun. 2026); FSPCA/FDA — Manual de Controles Preventivos (21 CFR 117); FDA CPG Sec. 555.425; Codex Alimentarius CODEX STAN 1-1985; NTC 5970; NTC-ISO 22002-1.
+        Ante cualquier discrepancia, prevalece la versión vigente del documento oficial P-HCP-079.
+      </p>
+    </section>
 
     <section class="cta-evaluacion">
-      <p>Cuando termines de repasar el material, presenta la evaluación:</p>
+      <p>Cuando termines de repasar el material, presenta la evaluación. <strong>Importante:</strong> una vez que empieces a responder, no podrás volver a esta página.</p>
       <a class="btn btn-primario" href="evaluacion.html">Realizar evaluación</a>
     </section>
   </div>

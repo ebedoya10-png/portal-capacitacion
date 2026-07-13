@@ -8,7 +8,7 @@
 </head>
 <body>
   <div class="contenedor">
-    <a class="enlace-volver" href="../../index.html">&larr; Volver al portal</a>
+    <a class="enlace-volver" href="contenido.html">&larr; Volver al contenido</a>
 
     <header class="encabezado">
       <h1 id="titulo"></h1>
@@ -33,14 +33,15 @@
 
       <p class="instrucciones">
         Lea cada pregunta y seleccione una sola respuesta (A, B o C).
-        Nota mínima de aprobación: <strong>80% (8 de 10)</strong>.
+        Nota mínima de aprobación: <strong>80%</strong>.
+        Una vez que empieces a responder, no podrás volver atrás.
       </p>
 
       <div class="progreso-quiz">
         <div class="barra-progreso">
           <div class="barra-progreso-relleno" id="progresoRelleno" style="width:0%"></div>
         </div>
-        <span id="progresoTexto">0 de 10 respondidas</span>
+        <span id="progresoTexto"></span>
       </div>
 
       <section id="preguntas" class="preguntas"></section>
@@ -53,6 +54,7 @@
     <section id="resultado" class="resultado" hidden></section>
   </div>
 
+  <script src="../../shared/anti-retroceso.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   <script src="../../shared/emailjs-config.js"></script>
   <script src="preguntas.js"></script>

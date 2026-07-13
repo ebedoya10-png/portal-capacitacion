@@ -56,6 +56,8 @@ contenedorPreguntas.addEventListener("change", (evento) => {
   actualizarProgreso();
 });
 
+actualizarProgreso();
+
 formulario.addEventListener("submit", (evento) => {
   evento.preventDefault();
 
@@ -135,6 +137,8 @@ function mostrarResultado({ datosEvaluado, aciertos, puntaje, estado, respuestas
   });
 
   enviarCorreoResultado({ datosEvaluado, aciertos, puntaje, estado, detallePreguntas });
+
+  window.dispatchEvent(new Event("evaluacion:enviada"));
 }
 
 function animarPuntaje(valorFinal) {

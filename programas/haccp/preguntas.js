@@ -1,69 +1,110 @@
-// Preguntas basadas en Evaluaciones\Evaluacion_Induccion_HACCP_ISC.xlsx
+// Preguntas basadas en Temas de capacitacion\HACCP\Contenido_Capacitacion_HACCP_ISC.md
+// (Plan de Control de Peligros P-HCP-079 v15, Ingenio San Carlos)
 const EVALUACION = {
   id: "haccp",
-  titulo: "INGENIO SAN CARLOS | Evaluación de inducción",
-  subtitulo: "Plan de Control de Peligros — HACCP y Controles Preventivos (FSMA)",
-  notaMinima: 0.8, // 80% = 8 de 10
+  titulo: "Plan de Control de Peligros — HACCP y Controles Preventivos (FSMA)",
+  subtitulo: "Ingenio San Carlos | Evaluación de inducción",
+  notaMinima: 0.8, // 80%
   preguntas: [
     {
       texto: "¿Qué es el sistema HACCP (APPCC)?",
       opciones: {
         A: "Un análisis de laboratorio que se realiza únicamente al producto terminado.",
-        B: "Un sistema preventivo que identifica, evalúa y controla los peligros significativos para la inocuidad.",
+        B: "Un sistema preventivo que identifica, evalúa y controla los peligros significativos para la inocuidad alimentaria.",
         C: "Un programa de mantenimiento de los equipos de la planta."
       },
       correcta: "B",
-      justificacion: "HACCP identifica, evalúa y controla los peligros significativos; es preventivo, no una prueba final."
+      justificacion: "HACCP anticipa el peligro y lo controla en el proceso, en vez de reaccionar analizando solo el producto terminado."
     },
     {
-      texto: "¿Por qué el enfoque HACCP controla los peligros durante el proceso y no solo al final?",
-      opciones: {
-        A: "Porque prevenir en el proceso es más confiable que inspeccionar todo el producto terminado.",
-        B: "Porque analizar el producto terminado está prohibido por la ley.",
-        C: "Porque así se reduce el número de operarios necesarios."
-      },
-      correcta: "A",
-      justificacion: "El origen (programa espacial) mostró que inspeccionar todo el producto final es inviable; se previene en el proceso."
-    },
-    {
-      texto: "Los tres tipos (familias) de peligro que se controlan en un alimento son:",
+      texto: "Un peligro es cualquier agente con potencial de causar enfermedad o lesión. ¿Cuáles son sus tres familias?",
       opciones: {
         A: "Eléctrico, mecánico y térmico.",
-        B: "Biológico, químico y físico.",
+        B: "Biológico, químico (incluye alérgenos) y físico.",
         C: "Visual, sonoro y ambiental."
       },
       correcta: "B",
-      justificacion: "Las tres familias de peligro son biológico, químico y físico."
+      justificacion: "Las tres familias de peligro son biológico, químico (incluidos radiológicos y alérgenos) y físico."
     },
     {
-      texto: "¿Qué es un Punto Crítico de Control (PCC)?",
+      texto: "¿Cuáles son las cuatro familias de controles preventivos que añade el enfoque FSMA sobre el HACCP tradicional?",
       opciones: {
-        A: "Cualquier etapa del proceso donde hay un operario trabajando.",
-        B: "Una etapa donde el control es esencial y cuenta con un límite crítico medible.",
-        C: "Un punto de la planta donde se almacenan los registros."
+        A: "Proceso, alérgenos, saneamiento y cadena de suministro.",
+        B: "Eléctricos, mecánicos, químicos y ambientales.",
+        C: "Producción, ventas, logística y mantenimiento."
       },
-      correcta: "B",
-      justificacion: "El PCC es una etapa donde el control es esencial y tiene un límite crítico medible."
+      correcta: "A",
+      justificacion: "FSMA reconoce controles de proceso (típicamente los PCC), alérgenos, saneamiento y cadena de suministro."
     },
     {
-      texto: "¿Cuál es la diferencia entre un PCC y un PPRO?",
+      texto: "¿Cuál es la diferencia de fondo entre un PCC y un PPRO?",
       opciones: {
         A: "El PPRO no es importante y puede omitirse.",
-        B: "El PCC tiene un límite crítico exacto; el PPRO se gestiona con criterios y frecuencias, y también protege al consumidor.",
-        C: "El PCC aplica solo en oficinas y el PPRO solo en el campo."
+        B: "El PCC exige un límite crítico medible; el PPRO se gestiona con criterios de acción y frecuencias, pero es igual de importante.",
+        C: "El PCC aplica solo en oficinas y el PPRO solo en campo."
       },
       correcta: "B",
-      justificacion: "El PCC usa límite crítico exacto; el PPRO usa criterios y frecuencias, pero también protege al consumidor."
+      justificacion: "La diferencia es de mecanismo de control, no de importancia: si falla un PPRO (p. ej. sulfitos), hay igualmente un riesgo real como un alérgeno no declarado."
     },
     {
-      texto: "¿Qué añade el enfoque de controles preventivos de FSMA respecto al HACCP tradicional?",
+      texto: "¿Cuántos PCC y PPRO tiene definidos el plan de control de peligros de ISC (P-HCP-079)?",
       opciones: {
-        A: "Elimina la necesidad de las buenas prácticas de manufactura (BPM).",
-        B: "Reconoce controles de proceso, alérgenos, saneamiento y cadena de suministro.",
-        C: "Solo aplica a productos importados a Estados Unidos."
+        A: "3 PCC y 4 PPRO (7 controles en total).",
+        B: "7 PCC y ningún PPRO.",
+        C: "1 PCC y 1 PPRO."
+      },
+      correcta: "A",
+      justificacion: "El plan de ISC define 3 PCC (metales en banda, metales en caída libre, conteo de piezas big bag) y 4 PPRO (madurantes, sulfitos, malla no metálica, rejillas magnéticas)."
+    },
+    {
+      texto: "¿En qué etapa del proceso está ubicado el PCC de detección de metales en caída libre?",
+      opciones: {
+        A: "Empaque industrial (EMI).",
+        B: "Almacenamiento y despacho (AYD).",
+        C: "Recepción y preparación de caña (RPC)."
+      },
+      correcta: "A",
+      justificacion: "El detector de caída libre está en Empaque industrial, con mayor sensibilidad (1,5/1,2/1,2 mm) que el detector de banda de Almacenamiento y despacho."
+    },
+    {
+      texto: "Sobre el PPRO de sulfitos: ¿cuál es el límite normativo y cuál el criterio interno más estricto de ISC?",
+      opciones: {
+        A: "Normativo ≤ 10 mg/kg; criterio interno más estricto de 6 mg/kg.",
+        B: "Normativo ≤ 6 mg/kg; criterio interno de 10 mg/kg.",
+        C: "Normativo ≤ 100 mg/kg; criterio interno de 60 mg/kg."
+      },
+      correcta: "A",
+      justificacion: "El límite normativo (CODEX STAN 1-1985) es 10 mg/kg, pero ISC aplica un criterio interno más estricto de 6 mg/kg."
+    },
+    {
+      texto: "¿Cuál es la fuerza magnética mínima exigida a las rejillas magnéticas (PPRO de retención ferrosa)?",
+      opciones: {
+        A: "≥ 6.821 Gauss.",
+        B: "≥ 682 Gauss.",
+        C: "No se exige un valor mínimo, solo inspección visual."
+      },
+      correcta: "A",
+      justificacion: "El criterio de acción de las rejillas magnéticas exige una fuerza magnética mínima de 6.821 Gauss, verificada interna (mensual) y externamente (semestral)."
+    },
+    {
+      texto: "Según la referencia de la FDA (CPG Sec. 555.425) citada en el plan de ISC, ¿qué tamaño de material extraño duro/cortopunzante representa un riesgo para la salud del consumidor?",
+      opciones: {
+        A: "Mayor a 7 mm.",
+        B: "Mayor a 70 mm.",
+        C: "Cualquier tamaño, sin excepción."
+      },
+      correcta: "A",
+      justificacion: "La directriz FDA CPG Sec. 555.425 usa el umbral de más de 7 mm como referencia de riesgo para varios controles físicos del plan."
+    },
+    {
+      texto: "¿Qué significa declarar un producto como PPNI?",
+      opciones: {
+        A: "Que el producto ya fue aprobado para despacho inmediato.",
+        B: "Producto Potencialmente No Inocuo: se separa cuando un control se incumple, hasta definir su disposición.",
+        C: "Que el producto pertenece a un nuevo lote sin analizar."
       },
       correcta: "B",
-      justificacion: "FSMA amplía HACCP con controles de proceso, alérgenos, saneamiento y cadena de suministro, sobre la base de las BPM."
+      justificacion: "PPNI (Producto Potencialmente No Inocuo) es el producto que se segrega ante una desviación, hasta decidir su disposición: liberación, reproceso o venta a industria no alimentaria."
     },
     {
       texto: "¿Cuál es la diferencia entre una corrección y una acción correctiva?",
@@ -73,37 +114,17 @@ const EVALUACION = {
         C: "La corrección la hace la gerencia y la acción correctiva el operario."
       },
       correcta: "B",
-      justificacion: "Corrección = arreglo inmediato; acción correctiva = evita la recurrencia y evalúa el producto afectado."
+      justificacion: "Corrección = arreglo inmediato del problema; acción correctiva = además evita la recurrencia y evalúa el producto afectado."
     },
     {
-      texto: "¿Cuántos PCC y PPRO tiene definidos el plan de control de peligros de ISC?",
+      texto: "En el contexto del plan de ISC, ¿qué es NOVA?",
       opciones: {
-        A: "3 PCC y 4 PPRO.",
-        B: "7 PCC y ningún PPRO.",
-        C: "1 PCC y 1 PPRO."
-      },
-      correcta: "A",
-      justificacion: "El plan de ISC define 3 PCC y 4 PPRO (7 controles)."
-    },
-    {
-      texto: "En el plan de ISC, los sulfitos se controlan como un PPRO porque representan un peligro de tipo:",
-      opciones: {
-        A: "Físico (material extraño).",
-        B: "Biológico (microorganismos).",
-        C: "Químico – alérgeno."
-      },
-      correcta: "C",
-      justificacion: "Los sulfitos son un peligro químico de tipo alérgeno; se controlan como PPRO."
-    },
-    {
-      texto: "Si en la verificación un detector de metales (PCC) NO rechaza uno de los patrones, ¿qué se debe hacer?",
-      opciones: {
-        A: "Continuar la producción y anotarlo al final del turno.",
-        B: "Segregar el producto desde la última verificación correcta y declararlo Producto Potencialmente No Inocuo (PPNI).",
-        C: "Apagar el detector y seguir empacando sin dejar registro."
+        A: "El proveedor externo que certifica el plan HACCP.",
+        B: "El aplicativo donde ISC documenta y da seguimiento a los planes de acción.",
+        C: "El nombre del laboratorio externo que analiza los sulfitos."
       },
       correcta: "B",
-      justificacion: "Ante un patrón no rechazado se segrega el producto desde la última verificación correcta y se declara PPNI."
+      justificacion: "NOVA es el aplicativo interno de ISC donde se documentan y se les da seguimiento a los planes de acción derivados de las acciones correctivas."
     }
   ]
 };
